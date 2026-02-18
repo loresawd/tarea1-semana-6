@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
+<label for="nombre">Escribe tu nombre:</label>
+<input type="text" id="inputNombre" placeholder="Tu nombre aquí...">
+
+<p id="mensaje"></p>
+
+<script>
+  const input = document.getElementById('inputNombre');
+  const parrafo = document.getElementById('mensaje');
+
+  // Tarea 1 y 2 combinadas
+  input.oninput = function() {
+    // Si el input está vacío, el párrafo también
+    if (input.value === "") {
+      parrafo.innerText = "";
+    } else {
+      // Tarea 2: Agregamos el "Hola, " antes del valor
+      parrafo.innerText = "Hola, " + input.value;
+    }
+  };
+</script>
